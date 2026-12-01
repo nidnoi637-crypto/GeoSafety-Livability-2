@@ -1,5 +1,4 @@
-<!DOCTYPE html> lang="th" class="h-full dark">
-<head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="ระบบวิเคราะห์ความน่าอยู่และความปลอดภัย โรงเรียนบุญเหลือวิทยานุสรณ์ ต.โคกสูง อ.เมืองนครราชสีมา จ.นครราชสีมา ประเมินจุดเสี่ยง สภาพอากาศ ค่าฝุ่น PM2.5 สด และจุดบริการฉุกเฉินรอบโรงเรียน">
